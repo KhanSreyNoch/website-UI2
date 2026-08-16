@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins'sans-serif;
+}
+@media  (max-width: 700px) {
+    .pricing_home{
+        font-size: 9px;
+    }
+    
+     .tpricing_home{
+    font-size: 10PX;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;}
+    .box_pricing{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+}   
+
+.pricing_home{
+    
+    margin-top: 20px;
+    
+    
+    
+
+}
+.header_pricing{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.box_pricing{
+    
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    column-gap: 30px;
+    margin-top: 20px;
+}
+.box1_pricing>img{
+    height: 300px;
+    width: 300px;
+}

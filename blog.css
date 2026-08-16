@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins'sans-serif;
+}
+@media  (max-width: 700px) {
+   .blog_right{
+    font-size: 10px;
+   }
+   .blog_home{
+    flex-wrap: wrap;
+    display: flex;
+   }
+}
+
+.blog{
+    
+    margin-top: 45px;
+    
+    
+}
+.blog_home{
+    display: flex;
+    justify-content: center;
+    
+}
+.blog_left>img{
+    height: 300px;
+    width: 340px;
+    border-color: antiquewhite;
+    
+    
+
+}
+
+/* .blog{
+    
+    margin-top: 20px;
+    
+} */
+/* .blog_home{
+    justify-content: center;
+    display: flex;
+} */
+/* .blog_left>img{
+    height: 270px;
+    width: 320px;
+} */
+
+/* footer */
